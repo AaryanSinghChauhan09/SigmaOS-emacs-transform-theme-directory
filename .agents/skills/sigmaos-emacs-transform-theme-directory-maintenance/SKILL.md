@@ -1,6 +1,6 @@
 ---
 name: sigmaos-emacs-transform-theme-directory-maintenance
-description: Maintain SigmaOS-emacs-transform-theme-directory (system): No GitHub description is set; component scope remains unclassified.
+description: "Maintain SigmaOS-emacs-transform-theme-directory (system): No GitHub description is set; component scope remains unclassified."
 ---
 
 # SigmaOS-emacs-transform-theme-directory Maintenance & Parity Skill
